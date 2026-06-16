@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>[Your Name] | Faculty & Staff Profile</title>
+    <!-- Tailwind CSS for modern, responsive styling -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <!-- FontAwesome for professional icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans">
+
+    <!-- Header / Navigation -->
+    <header class="bg-emerald-800 text-white shadow-md">
+        <div class="max-w-5xl mx-auto px-4 py-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <!-- Moraine Valley style green accent/icon -->
+                <div class="h-8 w-2 bg-emerald-400 rounded"></div>
+                <span class="text-xl font-bold tracking-wide">[Your Name]</span>
+            </div>
+            <nav class="flex gap-6">
+                <a href="#about" class="hover:text-emerald-300 transition-colors">About</a>
+                <a href="#education" class="hover:text-emerald-300 transition-colors">Education</a>
+                <a href="#contact" class="hover:text-emerald-300 transition-colors">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main class="max-w-5xl mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        
+        <!-- Left Column: Quick Profile Card -->
+        <aside class="md:col-span-1">
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-6 text-center sticky top-6">
+                <!-- Profile Avatar Placeholder -->
+                <div class="w-32 h-32 bg-emerald-100 text-emerald-800 rounded-full mx-auto flex items-center justify-center text-4xl font-bold mb-4 border-4 border-white shadow-inner">
+                    <!-- Grab your initials dynamically -->
+                    [YN]
+                </div>
+                
+                <h1 class="text-2xl font-bold text-gray-900">[Your Name]</h1>
+                <p class="text-emerald-700 font-medium mt-1">[Your Job Title / Position]</p>
+                <p class="text-gray-500 text-sm mt-1">[Department Name]</p>
+                
+                <div class="w-full h-px bg-gray-100 my-6"></div>
+
+                <!-- Quick Contact Sub-list -->
+                <div class="text-left space-y-3 text-sm">
+                    <div class="flex items-center gap-3 text-gray-600">
+                        <i class="fa-solid fa-envelope w-5 text-emerald-600 text-center"></i>
+                        <a href="mailto:[your.email@morainevalley.edu]" class="hover:underline truncate">[your.email@morainevalley.edu]</a>
+                    </div>
+                    <div class="flex items-center gap-3 text-gray-600">
+                        <i class="fa-solid fa-phone w-5 text-emerald-600 text-center"></i>
+                        <span>[Phone Number / Extension]</span>
+                    </div>
+                    <div class="flex items-center gap-3 text-gray-600">
+                        <i class="fa-solid fa-location-dot w-5 text-emerald-600 text-center"></i>
+                        <span>Office: [Office Room / Building]</span>
+                    </div>
+                </div>
+
+                <!-- Institutional Link -->
+                <div class="mt-6">
+                    <a href="https://campusdirectory.morainevalley.edu/pages/details.html?employeeID=0705715" 
+                       target="_blank" 
+                       class="inline-flex items-center justify-center gap-2 w-full bg-gray-100 hover:bg-gray-200 text-gray-700 text-xs font-semibold py-2 px-4 rounded-lg transition-colors">
+                        View Campus Directory <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Right Column: Main Details -->
+        <section class="md:col-span-2 space-y-8">
+            
+            <!-- About section -->
+            <div id="about" class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+                <h2 class="text-xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-user-tie text-emerald-700"></i> Professional Overview
+                </h2>
+                <p class="text-gray-600 leading-relaxed">
+                    Welcome to my academic and professional repository page. I am a faculty/staff member at <strong>Moraine Valley Community College</strong>, dedicated to fostering student success and excellence within our campus community. 
+                </p>
+                <p class="text-gray-600 leading-relaxed mt-4">
+                    [Feel free to write a brief sentence or paragraph here regarding your courses taught, professional goals, or day-to-day responsibilities at MVCC.]
+                </p>
+            </div>
+
+            <!-- Education section -->
+            <div id="education" class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+                <h2 class="text-xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-graduation-cap text-emerald-700"></i> Education & Credentials
+                </h2>
+                <!-- Academic Timeline item -->
+                <div class="relative pl-6 border-l-2 border-emerald-200 space-y-6">
+                    <div class="relative">
+                        <!-- Timeline Dot -->
+                        <div class="absolute -left-[31px] top-1 bg-emerald-600 w-4 h-4 rounded-full border-4 border-white shadow"></div>
+                        <h3 class="font-semibold text-gray-900">[Degree Title, e.g., Master of Science in Computer Science]</h3>
+                        <p class="text-sm text-gray-500">[University/Institution Name]</p>
+                    </div>
+                    
+                    <!-- Copy-paste this block if you have multiple degrees listed -->
+                    <div class="relative">
+                        <div class="absolute -left-[31px] top-1 bg-emerald-600 w-4 h-4 rounded-full border-4 border-white shadow"></div>
+                        <h3 class="font-semibold text-gray-900">[Degree Title, e.g., Bachelor of Arts]</h3>
+                        <p class="text-sm text-gray-500">[University/Institution Name]</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- GitHub Repositories Showcase -->
+            <div class="bg-white rounded-xl shadow-sm border border-gray-100 p-8">
+                <h2 class="text-xl font-bold text-gray-900 border-b pb-3 mb-4 flex items-center gap-2">
+                    <i class="fa-solid fa-cubes text-emerald-700"></i> Repository Projects
+                </h2>
+                <p class="text-gray-600 text-sm mb-4">Explore curriculum materials, scripts, or project documentations hosted right here on my GitHub account:</p>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Project Box 1 -->
+                    <div class="border border-gray-200 rounded-lg p-4 hover:border-emerald-500 transition-colors">
+                        <h3 class="font-semibold text-sm text-emerald-800 flex items-center gap-1">
+                            <i class="fa-regular fa-folder-open"></i> Course-Materials
+                        </h3>
+                        <p class="text-xs text-gray-500 mt-1">Syllabi, assignments, and presentation slides for upcoming terms.</p>
+                    </div>
+                    <!-- Project Box 2 -->
+                    <div class="border border-gray-200 rounded-lg p-4 hover:border-emerald-500 transition-colors">
+                        <h3 class="font-semibold text-sm text-emerald-800 flex items-center gap-1">
+                            <i class="fa-regular fa-folder-open"></i> Student-Resources
+                        </h3>
+                        <p class="text-xs text-gray-500 mt-1">Guides, reference documentations, and helpful links for MVCC students.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-400 mt-16 py-8 border-t-4 border-emerald-800">
+        <div class="max-w-5xl mx-auto px-4 text-center text-xs space-y-2">
+            <p>&copy; 2026 [Your Name]. All Rights Reserved.</p>
+            <p>Affiliated with <a href="https://www.morainevalley.edu" target="_blank" class="text-emerald-400 hover:underline">Moraine Valley Community College</a></p>
+        </div>
+    </footer>
+
+</body>
+</html>
